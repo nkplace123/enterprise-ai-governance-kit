@@ -1,0 +1,8 @@
+billing_month,cost_center,department,tool_name,assigned_seats,active_seats,active_rate_pct,inactive_30d_seats,unit_price_usd,fx_rate_krw,total_usd,total_krw,action_note
+2026-10,CC-1010,경영기획팀,Claude Team,6,6,100.0,0,30,1380,180,248400,유지
+2026-10,CC-1020,경영지원팀,Claude Team,5,5,100.0,0,30,1380,150,207000,유지
+2026-10,CC-2010,해외영업팀,Claude Team,8,6,75.0,2,30,1380,240,331200,미사용 2석 1차 회수 안내
+2026-10,CC-2020,마케팅팀,Claude Team,5,4,80.0,1,30,1380,150,207000,미사용 1석 1차 회수 안내
+2026-10,CC-3010,IT개발팀,Claude Team,6,6,100.0,0,30,1380,180,248400,유지
+2026-10,CC-3010,IT개발팀,GitHub Copilot Business,10,9,90.0,1,19,1380,190,262200,퇴직자 1석 즉시 회수
+2026-10,CC-4010,품질기획팀,Claude Team,4,2,50.0,2,30,1380,120,165600,미사용 2석 회수 및 재배정
